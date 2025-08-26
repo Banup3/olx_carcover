@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run OLX Scraper (Headless CSV)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/olx_car_cover_scraper.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--headless",
+                "--query", "car cover",
+                "--format", "csv"
+            ]
+        },
+        {
+            "name": "Run OLX Scraper (JSONL)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/olx_car_cover_scraper.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--headless",
+                "--query", "car cover",
+                "--format", "jsonl"
+            ]
+        }
+    ]
+}
